@@ -55,73 +55,81 @@ routes/
  ├── web.php
 database/
  ├── migrations/
-⚙️ Installation & configuration
-1️⃣ Cloner le projet
-bash
-Copy code
-git clone https://github.com/votre-username/appointy.git
+ ```
+
+## ⚙️ Installation & configuration
+
+### 1️⃣ Cloner le projet
+``` bash
+git clone https://github.com/ericmkr/APPOINTY.git```
 cd appointy
-2️⃣ Installer les dépendances
-bash
-Copy code
+```
+
+### 2️⃣ Installer les dépendances
+``` bash
 composer install
 npm install
 npm run dev
-3️⃣ Configuration de l’environnement
-bash
-Copy code
+```
+
+### 3️⃣ Configuration de l’environnement
+``` bash
 cp .env.example .env
 php artisan key:generate
-Configurer la base de données dans le fichier .env :
+```
 
-env
-Copy code
+## Configurer la base de données dans le fichier .env :
+
+``` env
 DB_DATABASE=appointy
 DB_USERNAME=root
 DB_PASSWORD=
-4️⃣ Migration de la base de données
-bash
-Copy code
+```
+### 4️⃣ Migration de la base de données
+``` bash
 php artisan migrate
-5️⃣ Lancer le serveur
-bash
-Copy code
+```
+
+### 5️⃣ Lancer le serveur
+``` bash
 php artisan serve
+```
+
 Accéder à l’application :
 👉 http://127.0.0.1:8000
 
-🧪 Comptes de test (optionnel)
-Rôle	Email	Mot de passe
-Admin	admin@appointy.test	password
-Client	client@appointy.test	password
+## 🧪 Comptes de test (optionnel)
+Rôle    |	       Email         |  Mot de passe
+Admin   |	admin@appointy.test  |	password
+Client  |	client@appointy.test |	password
 
-📈 Évolutions prévues
-Notifications email / WhatsApp
+## 📈 Évolutions prévues
+- Notifications email / WhatsApp
 
-Paiement Mobile Money
+- Paiement Mobile Money
 
-Statistiques et rapports
+- Statistiques et rapports
 
-Gestion multi-utilisateurs
+- Gestion multi-utilisateurs
 
-API REST pour application mobile
+- API REST pour application mobile
 
-Mode SaaS (abonnements)
+- Mode SaaS (abonnements)
 
-🤝 Contribution
+## 🤝 Contribution
 Les contributions sont bienvenues :
 
-Fork le projet
+- Fork le projet
 
-Crée une branche (feature/ma-feature)
+- Crée une branche (feature/ma-feature)
 
-Commit tes changements
+- Commit tes changements
 
-Ouvre une Pull Request
+- Ouvre une Pull Request
 
-📄 Licence
+## 📄 Licence
 Ce projet est sous licence MIT.
 
-✨ Auteur
+## ✨ Auteur
 Victor Eric Moukouri (mkr)
 Vision : créer des solutions numériques simples, utiles et adaptées aux réalités locales.
